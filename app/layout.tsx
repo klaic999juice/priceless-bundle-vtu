@@ -6,27 +6,27 @@ import { ToastProvider } from "@/components/toast";
 
 export const metadata: Metadata = {
   title: {
-    default: "Priceless Bundle — Data that never overcharges",
-    template: "%s · Priceless Bundle",
+    default: "RBN — Data that never overcharges",
+    template: "%s · RBN",
   },
   description:
     "Buy MTN, Telecel and AirtelTigo data bundles at agent prices. Instant delivery, wallet top-ups, and a squad programme for resellers in Ghana.",
-  applicationName: "Priceless Bundle",
+  applicationName: "RBN",
   icons: {
     icon: [{ url: "/logo.png", type: "image/png" }],
     apple: [{ url: "/logo.png" }],
     shortcut: [{ url: "/logo.png" }],
   },
   openGraph: {
-    title: "Priceless Bundle",
+    title: "RBN",
     description: "Data bundles at agent prices, delivered instantly across Ghana.",
-    siteName: "Priceless Bundle",
+    siteName: "RBN",
     images: [{ url: "/logo.png" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Priceless Bundle",
+    title: "RBN",
     description: "Data bundles at agent prices, delivered instantly across Ghana.",
     images: ["/logo.png"],
   },
@@ -40,7 +40,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body className="flex min-h-screen flex-col antialiased">
         <ToastProvider>
           <SiteHeader />

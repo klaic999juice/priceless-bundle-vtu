@@ -22,7 +22,7 @@ export function Splash() {
     >
       <Logo size={72} />
       <p className="text-lg font-extrabold tracking-tight text-ember-50">
-        Priceless <span className="bg-fire-gradient bg-clip-text text-transparent">Bundle</span>
+        <span className="bg-fire-gradient bg-clip-text text-transparent">RBN</span>
       </p>
       <div className="h-1 w-32 overflow-hidden rounded-full bg-coal-700">
         <div className="h-full w-1/2 animate-shimmer rounded-full bg-fire-gradient" />

@@ -9,7 +9,7 @@ export function SiteFooter() {
           <div className="max-w-sm">
             <div className="flex items-center gap-2.5">
               <Logo size={30} />
-              <span className="text-sm font-extrabold tracking-tight text-ember-50">Priceless Bundle</span>
+              <span className="text-sm font-extrabold tracking-tight text-ember-50">RBN</span>
             </div>
             <p className="mt-3 text-sm leading-relaxed text-ember-100/55">
               Data bundles at agent prices, delivered instantly across Ghana. MTN, Telecel and AirtelTigo —
@@ -39,7 +39,7 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-8 flex flex-col gap-2 border-t border-coal-700/60 pt-6 text-xs text-ember-100/40 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Priceless Bundle by LongKinnex Tech and Data</p>
+          <p>© 2026 RBN by LongKinnex Tech and Data</p>
           <p>Prices in Ghana Cedis (GH₵). Bundles are non-refundable once delivered.</p>
         </div>
       </div>

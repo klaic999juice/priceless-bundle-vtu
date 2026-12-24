@@ -5,7 +5,7 @@ import { useState } from "react";
 
 /**
  * The single logo component. Every logo in the app renders through this,
- * and it always points at /public/logo.png — unchanged.
+ * and it always points at /public/logo.png.
  * If the file is missing, it degrades to the wordmark instead of a broken image.
  */
 export function Logo({ size = 36, className = "" }: { size?: number; className?: string }) {
@@ -14,11 +14,11 @@ export function Logo({ size = 36, className = "" }: { size?: number; className?:
   if (failed) {
     return (
       <span
-        className={`inline-flex items-center justify-center rounded-xl bg-fire-gradient font-black text-coal-900 ${className}`}
+        className={`inline-flex items-center justify-center rounded-xl bg-fire-gradient font-black text-[#171413] ${className}`}
         style={{ width: size, height: size, fontSize: size * 0.42 }}
-        aria-label="Priceless Bundle"
+        aria-label="RBN"
       >
-        PB
+        RBN
       </span>
     );
   }
@@ -26,7 +26,7 @@ export function Logo({ size = 36, className = "" }: { size?: number; className?:
   return (
     <Image
       src="/logo.png"
-      alt="Priceless Bundle"
+      alt="RBN"
       width={size}
       height={size}
       priority

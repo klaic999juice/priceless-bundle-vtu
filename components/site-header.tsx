@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Logo } from "./logo";
+import { ThemeToggle } from "./theme-toggle";
 
 const NAV = [
   { href: "/buy", label: "Buy Data" },
@@ -38,7 +39,7 @@ export function SiteHeader() {
         <Link href="/" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
           <Logo size={34} />
           <span className="text-[15px] font-extrabold tracking-tight text-ember-50">
-            Priceless <span className="bg-fire-gradient bg-clip-text text-transparent">Bundle</span>
+            <span className="bg-fire-gradient bg-clip-text text-transparent">RBN</span>
           </span>
         </Link>
 
@@ -60,6 +61,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="hidden items-center gap-2 md:flex">
+          <ThemeToggle />
           {me ? (
             <Link href="/wallet" className="btn-ghost">
               <span className="h-1.5 w-1.5 rounded-full bg-ember-400" />
@@ -89,6 +91,9 @@ export function SiteHeader() {
       {open && (
         <div className="border-t border-coal-700/70 bg-coal-900/95 px-4 py-3 md:hidden">
           <div className="flex flex-col gap-1">
+            <div className="flex justify-end py-1">
+              <ThemeToggle />
+            </div>
             {NAV.map((n) => (
               <Link
                 key={n.href}

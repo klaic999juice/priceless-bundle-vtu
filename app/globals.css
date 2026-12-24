@@ -4,12 +4,49 @@
 
 :root {
   --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: dark;
+  --coal-900: 11 10 9;
+  --coal-850: 18 16 16;
+  --coal-800: 23 20 19;
+  --coal-700: 33 28 26;
+  --coal-600: 46 39 36;
+  --coal-500: 61 52 48;
+  --ember-50: 255 247 237;
+  --ember-100: 255 237 213;
+  --ember-200: 254 215 170;
+  --ember-300: 253 186 116;
+  --ember-400: 251 146 60;
+  --ember-500: 249 115 22;
+  --ember-600: 234 88 12;
+  --ember-700: 194 65 12;
+  --ember-800: 154 52 18;
+  --ember-900: 124 45 18;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --coal-900: 255 255 255;
+  --coal-850: 250 250 249;
+  --coal-800: 245 245 244;
+  --coal-700: 231 229 228;
+  --coal-600: 214 211 209;
+  --coal-500: 168 162 158;
+  --ember-50: 28 25 23;
+  --ember-100: 68 64 60;
+  --ember-200: 87 83 78;
+  --ember-300: 154 52 18;
+  --ember-400: 194 65 12;
+  --ember-500: 217 72 15;
+  --ember-600: 194 65 12;
+  --ember-700: 154 52 18;
+  --ember-800: 124 45 18;
+  --ember-900: 92 33 14;
 }
 
 html,
 body {
-  background-color: #0b0a09;
-  color: #f5f1ee;
+  background-color: rgb(var(--coal-900));
+  color: rgb(var(--ember-50));
   -webkit-font-smoothing: antialiased;
 }
 
@@ -19,6 +56,12 @@ body {
     radial-gradient(800px 460px at 92% 4%, rgba(251, 191, 36, 0.10), transparent 62%);
   background-attachment: fixed;
   min-height: 100vh;
+}
+
+:root[data-theme="light"] body {
+  background-image:
+    radial-gradient(900px 500px at 12% -8%, rgba(217, 45, 11, 0.08), transparent 60%),
+    radial-gradient(800px 460px at 92% 4%, rgba(251, 191, 36, 0.08), transparent 62%);
 }
 
 ::selection {
@@ -40,7 +83,7 @@ body {
   }
 
   .btn-primary {
-    @apply btn bg-fire-gradient text-coal-900 shadow-ember-sm hover:brightness-110 active:scale-[0.99];
+    @apply btn bg-fire-gradient text-[#171413] shadow-ember-sm hover:brightness-110 active:scale-[0.99];
   }
 
   .btn-ghost {

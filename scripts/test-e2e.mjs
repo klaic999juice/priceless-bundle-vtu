@@ -45,7 +45,7 @@ async function main() {
   const home = await fetch(BASE + "/");
   ok("landing page responds 200", home.status === 200, `(got ${home.status})`);
   const html = await home.text();
-  ok("landing renders brand name", html.includes("Priceless"));
+  ok("landing renders brand name", html.includes("RBN"));
   ok("logo.png referenced in document", html.includes("/logo.png"));
 
   // ---------- AUTH ----------

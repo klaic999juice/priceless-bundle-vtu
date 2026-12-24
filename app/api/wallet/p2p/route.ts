@@ -20,7 +20,7 @@ export async function POST(req: Request) {
       "select id from users where phone = $1 and is_active = true",
       [phone]
     );
-    if (!recipient) return fail("RECIPIENT_NOT_FOUND", "No Priceless Bundle account uses that number.", 404);
+    if (!recipient) return fail("RECIPIENT_NOT_FOUND", "No RBN account uses that number.", 404);
     if (recipient.id === user.id) return fail("CANNOT_SEND_TO_SELF", "You cannot send money to yourself.", 400);
 
     await one("select fn_p2p_transfer($1,$2,$3)", [user.id, recipient.id, amount]);

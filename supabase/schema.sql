@@ -1,5 +1,5 @@
 -- ============================================================
--- Priceless Bundle — Supabase / Postgres schema
+-- RBN — Supabase / Postgres schema
 -- LongKinnex Tech and Data
 -- ============================================================
 -- Run this in the Supabase SQL editor (or via scripts/apply-schema.mjs).

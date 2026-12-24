@@ -210,7 +210,7 @@ export default function HomePage() {
               }`}
             >
               {t.featured && (
-                <span className="absolute -top-3 left-5 rounded-full bg-fire-gradient px-2.5 py-1 text-[10px] font-black uppercase tracking-wider text-coal-900">
+                <span className="absolute -top-3 left-5 rounded-full bg-fire-gradient px-2.5 py-1 text-[10px] font-black uppercase tracking-wider text-[#171413]">
                   Most popular
                 </span>
               )}

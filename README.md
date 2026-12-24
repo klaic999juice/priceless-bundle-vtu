@@ -1,4 +1,4 @@
-# Priceless Bundle
+# RBN
 
 A production-quality VTU (mobile data reselling) platform for Ghana, built by **LongKinnex Tech and Data**.
 
